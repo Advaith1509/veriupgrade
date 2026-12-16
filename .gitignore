@@ -1,0 +1,45 @@
+# macOS
+.DS_Store
+
+# Python environments, builds and test output
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+/build/
+/dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Local credentials and private audit inputs
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+/.secrets/
+/private/
+/inputs/
+/reports/
+
+# Local planning documents
+/important_docs/
+/PLAN.md
+
+# Database volumes, model weights and generated artifacts
+/pgdata/
+/models/
+/.cache/
+/snapshots/
+/artifacts/
+/eval/runs/
+*.safetensors
+*.gguf
+*.ckpt
+*.pt
+*.pth
+slurm-*.out
